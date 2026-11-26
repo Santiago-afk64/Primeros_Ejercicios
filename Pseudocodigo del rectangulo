@@ -1,13 +1,12 @@
-Algoritmo: Area del rectangulo
+Algoritmo: Area del rectangulo()
 Incio
   Definir h y g como enteros
-  h:
-   Escribir "Ingrese el valor de h"
-  g:
-   Escribir "Ingrese el valor de g"
-  Si h y g >= 0 hacer
+  Escribir "Ingrese el valor de h"
+  Leer h
+  Escribir "Ingrese el valor de g"
+  Leer g
+  Si h y g > 0 hacer
     Area <- base * altura
-  FinMientras
-  Presentar
-  Area
+  FinSi
+  Escribir "El Area es:", Area
 Fin

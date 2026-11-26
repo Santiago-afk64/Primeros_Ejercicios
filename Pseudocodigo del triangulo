@@ -8,6 +8,5 @@ Inicio
   Si a y b >= 0 hacer
     Area <- (base * altura)/2
   FinSi
-  Presentar
-  Area
+   Escribir "El area es:", Area
 Fin

@@ -9,13 +9,12 @@ Inicio
    Leer dato 3
   Escribir "Ingrese dato 4"
    Leer dato 4
-  Mientras d>=4 hacer
+  Si d<=4 entonces
     Suma <- dato 1 + dato 2 + dato 3 + dato 4 
-    Media aritmetica <- Suma / 2 
+    MediaAritmetica <- Suma / 2 
   SiNo 
     Escribir "Maximo 4 datos"
-  FinMientras
-  Presentar
-  Suma 
-  Media aritmetica
+  FinSi
+  Escribir "La suma es:", Suma
+  Escribir "La media aritmetica:", MediaAritmetica
 Fin
